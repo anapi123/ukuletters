@@ -1,5 +1,12 @@
+import tkinter as tk
+from src.window import TextEditor
+
 def main():
-    print("Hello from ukuletters!")
+    root = tk.Tk()
+
+    app = TextEditor(root)
+
+    root.mainloop()
 
 
 if __name__ == "__main__":
